@@ -1,0 +1,567 @@
+[
+    {
+        "department": "medicine",
+        "dpt_info": [
+            {
+                "session": "first_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "MED101", "course_name": "Introduction to Medicine", "credit_load": 3},
+                            {"course_code": "MED102", "course_name": "Human Anatomy", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "MED201", "course_name": "Physiology", "credit_load": 4},
+                            {"course_code": "MED202", "course_name": "Biochemistry", "credit_load": 3}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "second_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "MED301", "course_name": "Pathology", "credit_load": 4},
+                            {"course_code": "MED302", "course_name": "Microbiology", "credit_load": 3}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "MED401", "course_name": "Pharmacology", "credit_load": 4},
+                            {"course_code": "MED402", "course_name": "Clinical Medicine", "credit_load": 5}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "third_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "MED501", "course_name": "Surgery", "credit_load": 5},
+                            {"course_code": "MED502", "course_name": "Pediatrics", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "MED601", "course_name": "Obstetrics and Gynecology", "credit_load": 5},
+                            {"course_code": "MED602", "course_name": "Psychiatry", "credit_load": 4}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "fourth_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "MED701", "course_name": "Internal Medicine", "credit_load": 5},
+                            {"course_code": "MED702", "course_name": "Emergency Medicine", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "MED801", "course_name": "Family Medicine", "credit_load": 4},
+                            {"course_code": "MED802", "course_name": "Community Medicine", "credit_load": 3}
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "department": "engineering",
+        "dpt_info": [
+            {
+                "session": "first_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "ENG101", "course_name": "Introduction to Engineering", "credit_load": 3},
+                            {"course_code": "ENG102", "course_name": "Engineering Mathematics", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "ENG201", "course_name": "Engineering Physics", "credit_load": 4},
+                            {"course_code": "ENG202", "course_name": "Engineering Chemistry", "credit_load": 3}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "second_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "ENG301", "course_name": "Thermodynamics", "credit_load": 4},
+                            {"course_code": "ENG302", "course_name": "Fluid Mechanics", "credit_load": 3}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "ENG401", "course_name": "Solid Mechanics", "credit_load": 4},
+                            {"course_code": "ENG402", "course_name": "Electrical Circuits", "credit_load": 3}
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+
+     {
+        "department": "computer science",
+        "dpt_info": [
+            {
+                "session": "first_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 3},
+                            {"course_code": "", "course_name": "", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 4},
+                            {"course_code": "", "course_name": "", "credit_load": 3}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "second_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 4},
+                            {"course_code": "", "course_name": "", "credit_load": 3}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 4},
+                            {"course_code": "", "course_name": "", "credit_load": 5}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "third_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 5},
+                            {"course_code": "", "course_name": "", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 5},
+                            {"course_code": "", "course_name": "", "credit_load": 4}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "fourth_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 5},
+                            {"course_code": "", "course_name": "", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 4},
+                            {"course_code": "", "course_name": "", "credit_load": 3}
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+
+     {
+        "department": "international relations",
+        "dpt_info": [
+            {
+                "session": "first_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 3},
+                            {"course_code": "", "course_name": "", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 4},
+                            {"course_code": "", "course_name": "", "credit_load": 3}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "second_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 4},
+                            {"course_code": "", "course_name": "", "credit_load": 3}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 4},
+                            {"course_code": "", "course_name": "", "credit_load": 5}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "third_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 5},
+                            {"course_code": "", "course_name": "", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 5},
+                            {"course_code": "", "course_name": "", "credit_load": 4}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "fourth_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 5},
+                            {"course_code": "", "course_name": "", "credit_load": 4}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 4},
+                            {"course_code": "", "course_name": "", "credit_load": 3}
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+
+     {
+        "department": "Micro biology",
+        "dpt_info": [
+            {
+                "session": "first_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "GST 101", "course_name": "Communication skills in English", "credit_load": 1},
+                            {"course_code": "MTH 101", "course_name": "Elementary mathematics I", "credit_load": 3},
+                            {"course_code": "BIO 101", "course_name": "General Biology I", "credit_load": 3},
+                            {"course_code": "BIO 107", "course_name": "General Biology laboratory I", "credit_load": 1},
+                            {"course_code": "CHM 101", "course_name": "General Chemistry I", "credit_load": 3},
+                            {"course_code": "CHM 107", "course_name": "⁠General Chemistry laboratory I", "credit_load": 1},
+                            {"course_code": "PHY 101", "course_name": "⁠General physics I", "credit_load": 3},
+                            {"course_code": "PHY 107", "course_name": "⁠General physics laboratory I", "credit_load": 1},
+                            {"course_code": "MCB 113", "course_name": "⁠⁠Nigerian people and culture", "credit_load": 2},
+                            {"course_code": "GST 107", "course_name": "⁠Introduction to computer ", "credit_load": 2},
+                            {"course_code": "GST 171", "course_name": "⁠Ethics", "credit_load": 0},
+                            {"course_code": "GST 111", "course_name": "⁠History and Philosophy of science", "credit_load": 2},
+                            {"course_code": "GST 109", "course_name": "Use of Library study skills and ICT", "credit_load": 2}
+                            
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "GST 101", "course_name": "Communication skills in English", "credit_load": 2},
+                            {"course_code": "MTH 102", "course_name": "Elementary mathematics II ", "credit_load": 3},
+                            {"course_code": "BIO 102", "course_name": "General Biology II", "credit_load": 3},
+                            {"course_code": "BIO 108", "course_name": "General Biology practical II", "credit_load": 1},
+                            {"course_code": "CHM 102", "course_name": "General Chemistry II", "credit_load": 3},
+                            {"course_code": "CHM 108", "course_name": "General Chemistry Practical II", "credit_load": 1},
+                            {"course_code": "PHY 102", "course_name": "⁠General physics II", "credit_load": 3},
+                            {"course_code": "PHY 108", "course_name": "General physics practical II", "credit_load": 1},
+                            {"course_code": "MCB 122", "course_name": "⁠Introduction to microbiology", "credit_load": 3},
+                            {"course_code": "GST 106", "course_name": "⁠Introduction to Entrepreneurship", "credit_load": 2},
+                            {"course_code": "GST 105", "course_name": "Introduction to Christian theology ", "credit_load": 2},
+                            {"course_code": "GST 102", "course_name": "Philosophy, logic and human existence", "credit_load": 2}
+                            
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "second_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "GST 213", "course_name": "African People and Culture", "credit_load": 2},
+                            {"course_code": "GST 271 ", "course_name": "Ethics 2", "credit_load": 0},
+                            {"course_code": "GST 207", "course_name": "Introduction to Computer", "credit_load": 2},
+                            {"course_code": "MCB 201", "course_name": "General Microbiology", "credit_load": 3},
+                            {"course_code": "MCB 231", "course_name": "Basic Techniques in Microbiology", "credit_load": 2},
+                            {"course_code": "CHM 233", "course_name": "Polyfunctional Chemistry", "credit_load": 3},
+                            {"course_code": "CHM 257", "course_name": "Physical Chemistry", "credit_load": 3},
+                            {"course_code": "BCH 201", "course_name": "General Biochemistry ", "credit_load": 3},
+                            {"course_code": "BIO 201", "course_name": "Introductory Genetics", "credit_load": 3},
+                            {"course_code": "TET 211", "course_name": "Introduction to food science", "credit_load": 3}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "GST 205", "course_name": "Introduction to Christian theology", "credit_load": 2},
+                            {"course_code": "GST 222", "course_name": "Peace studies and conflict resolution", "credit_load": 2},
+                            {"course_code": "GST 223", "course_name": "Introduction to Entrepreneurship", "credit_load": 2},
+                            {"course_code": "GST 218", "course_name": "French", "credit_load": 2},
+                            {"course_code": "CHM 202", "course_name": "Organic chemistry II ", "credit_load": 3},
+                            {"course_code": "CHM 212", "course_name": "Basic inorganic chemistry ", "credit_load": 3},
+                            {"course_code": "BIO 212", "course_name": "Introductory ecology", "credit_load": 3},
+                            {"course_code": "MCB 202", "course_name": "General microbiology II", "credit_load": 3},
+                            {"course_code": "BOT 242", "course_name": "General techniques in botany", "credit_load": 3},
+                            {"course_code": "BCH 202", "course_name": "Biochemistry II", "credit_load": 3}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "third_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "MCB 305", "course_name": "Fungi of medical, food and industrial importance", "credit_load": 3},
+                            {"course_code": "MCB 325", "course_name": "Soil microbiology", "credit_load": 3},
+                            {"course_code": " MCB 307", "course_name": "Immunology", "credit_load": 3},
+                            {"course_code": "MCB 309", "course_name": "Food microbiology", "credit_load": 3},
+                            {"course_code": "BOT 351", "course_name": "Plant disease", "credit_load": 3},
+                            {"course_code": "GST 311", "course_name": "Entrepreneurial advance skills", "credit_load": 2}
+                            
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "STA 301", "course_name": "Statistics in research", "credit_load": 2},
+                            {"course_code": "MCB 398", "course_name": "⁠entrepreneurship and microbiology", "credit_load": 2},
+                            {"course_code": "MCB 324", "course_name": "Microbial ecology", "credit_load": 3},
+                            {"course_code": "MCB 326", "course_name": "Introductory virology", "credit_load": 3},
+                            {"course_code": " MCB 322", "course_name": " Bacterial Deviersity", "credit_load": 3},
+                            {"course_code": " MaCB 328", "course_name": "⁠BIODETERIORATION", "credit_load": 3},
+                            {"course_code": "ZOO 312", "course_name": "⁠Biology of tropical parasites", "credit_load": 3}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "fourth_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "ZOO 412", "course_name": "Principle of Parasitology", "credit_load": 4},
+                            {"course_code": "MCB 403", "course_name": "Pharmaceutical Microbiology", "credit_load": 3},
+                            {"course_code": "MCB 423", "course_name": "Industrial Microbiology", "credit_load": 3},
+                            {"course_code": "MCB 401", "course_name": "Assay Microbiology", "credit_load": 3},
+                            {"course_code": "MCB 407", "course_name": "Pthogenic Microbiology ", "credit_load": 3},
+                            {"course_code": "MCB 425", "course_name": "Environmental Microbiology", "credit_load": 3},
+                            {"course_code": "MCB 431", "course_name": "Petroleum Microbiology", "credit_load": 2},
+                            {"course_code": "MCB 405", "course_name": "Principle of Epidymology & Public Health", "credit_load": 2}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "", "course_name": "", "credit_load": 4},
+                            {"course_code": "", "course_name": "", "credit_load": 3}
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+
+    {
+        "department": "BIOTECHNOLOGY",
+        "dpt_info": [
+            {
+                "session": "first_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "MTH101", "course_name": "Basic Mathematics 1", "credit_load": 3},
+                            {"course_code": "CHM101", "course_name": "General Chemistry 1", "credit_load": 3},
+                            {"course_code": "PHY101", "course_name": "General Physics 1", "credit_load": 3},
+                            {"course_code": "PHY107", "course_name": "General Physics 1 Practical", "credit_load": 1},
+                            {"course_code": "GST107", "course_name": "Introduction to Computer Science", "credit_load": 3},
+                            {"course_code": "BIO101", "course_name": "General Biology 1", "credit_load": 3},
+                            {"course_code": "BIO107", "course_name": "Practical Biology 1", "credit_load": 3},
+                            {"course_code": "CHM107", "course_name": "Practical Chemistry 1", "credit_load": 1},
+                            {"course_code": "GST", "course_name": "Nigeria people and culture", "credit_load": 2},
+                            {"course_code": "GST171", "course_name": "Ethics", "credit_load": 0},
+                            {"course_code": "GST117", "course_name": "French", "credit_load": 1}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "MTH102", "course_name": "Basic Mathematics 2", "credit_load": 3},
+                            {"course_code": "BIO102", "course_name": "General Biology 2", "credit_load": 3},
+                            {"course_code": "PHY102", "course_name": "General Physics 2", "credit_load": 2},
+                            {"course_code": "PHY108", "course_name": "Practical Physics 2 ", "credit_load": 1},
+                            {"course_code": "GST102", "course_name": "Philosophy Logic & Human Existence ","credit_load": 2},
+                            {"course_code": "CHM102", "course_name": "General Chemistry 2", "credit_load": 3},
+                            {"course_code": "CHM108", "course_name": "Practical Chemistry 2", "credit_load": 1},
+                            {"course_code": "GST105", "course_name": "Introduction to Theology", "credit_load": 2},
+                            {"course_code": "BIO108", "course_name": "Practical Biology 2", "credit_load": 1},
+                            {"course_code": "GST106", "course_name": "Introduction to Entrepreneurship", "credit_load": 2}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "second_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "GST213", "course_name": "African Peoples and Culture", "credit_load": 2},
+                            {"course_code": "GST271", "course_name": "Ethics 2", "credit_load": 0},
+                            {"course_code": "CHM203", "course_name": "Analytical Chemistry 1", "credit_load": 3},
+                            {"course_code": "BCH201", "course_name": "General Biochemistry 1", "credit_load": 3},
+                            {"course_code": "STA201", "course_name": "Statistics for Biotechnological Sciences", "credit_load": 3},
+                            {"course_code": "ENT211", "course_name": "Entrepreneurship and Innovation", "credit_load": 2},
+                            {"course_code": "CHM205", "course_name": "Polyfunctional", "credit_load": 3},
+                            {"course_code": "BIO201", "course_name": "Introductory Genetics", "credit_load": 3}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "GST222", "course_name": "Peace Studies & Conflicts Reason", "credit_load": 2},
+                            {"course_code": "CHM202", "course_name": "Organic Chemistry II", "credit_load": 3},
+                            {"course_code": "BTG202", "course_name": "Introduction to Biotechnology", "credit_load": 3},
+                            {"course_code": "GST205", "course_name": "Introduction to Christian Theology", "credit_load": 2},
+                            {"course_code": "BTG204", "course_name": "Genetic Engineering", "credit_load": 3},
+                            {"course_code": "GST222", "course_name": "Peace & Conflict Resolution", "credit_load": 2},
+                            {"course_code": "BCH202", "course_name": "Biochemistry II", "credit_load": 3},
+                            {"course_code": "CHM212", "course_name": "Inorganic Chemistry II", "credit_load": 2},
+                            {"course_code": "BCH212", "course_name": "General Biochemistry 2", "credit_load": 3}
+                            
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "third_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "GST311", "course_name": "Entrepreneurial Advanced Skills", "credit_load": 2},
+                            {"course_code": "BTG301", "course_name": "Molecular Genetics", "credit_load": 3},
+                            {"course_code": "BTG305", "course_name": "Techniques in Biotechnology", "credit_load": 3},
+                            {"course_code": "BTG309", "course_name": "Food Biotechnology", "credit_load": 3},
+                            {"course_code": "BTG311", "course_name": "Plant and Animal Cell Tissue Culture", "credit_load": 3},
+                            {"course_code": "BTG313", "course_name": "Biotechnology for Animal Production", "credit_load": 3},
+                            {"course_code": "BTG315", "course_name": "Bio-informatics", "credit_load":3 },
+                            {"course_code": "BTG315", "course_name": "Industrial Biotechnology", "credit_load": 3}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "BTG302", "course_name": "Carbohydrate and Protein Metabolism", "credit_load": 3},
+                            {"course_code": "BTG312", "course_name": "Lipids and Nucleic Acid Metabolism", "credit_load": 3},
+                            {"course_code": "BTG308", "course_name": "Analytical Techniques in Biotechnology", "credit_load": 3},
+                            {"course_code": "BTG304", "course_name": "Enzyme Biotechnology", "credit_load": 3},
+                            {"course_code": "BTG320", "course_name": "Cytogenetics", "credit_load": 3},
+                            {"course_code": "BTG340", "course_name": "Bio-energetics and Thermodvnamics", "credit_load": 3},
+                            {"course_code": "BTG310", "course_name": "Statistical Computation for Research ", "credit_load": 3},
+                            {"course_code": "BTG306", "course_name": "Practical Biotechnology", "credit_load": 1}
+                        ]
+                    }
+                ]
+            },
+            {
+                "session": "fourth_year",
+                "semester": [
+                    {
+                        "name": "first_semester",
+                        "courses": [
+                            {"course_code": "BTG403", "course_name": "Research Methodology", "credit_load": 3},
+                            {"course_code": "BTG433", "course_name": "Bio-entrepreneur", "credit_load": 3},
+                            {"course_code": "BTG483", "course_name": "Seminars in Biotechnology", "credit_load": 3},
+                            {"course_code": "BTG405", "course_name": "Quality Control and Product Standardization", "credit_load": 3},
+                            {"course_code": "BTG423", "course_name": "Immunology and Immuno-Chemistry", "credit_load": 3},
+                            {"course_code": "BTG451", "course_name": "Environmental Biotechnology", "credit_load": 3},
+                            {"course_code": "BTG463", "course_name": "Bio-safety", "credit_load": 3}
+                        ]
+                    },
+                    {
+                        "name": "second_semester",
+                        "courses": [
+                            {"course_code": "BTG402", "course_name": "Research Project in Biotechnology", "credit_load": 3},
+                            {"course_code": "BTG404", "course_name": "Bioethics", "credit_load": 3},
+                            {"course_code": "BTG406", "course_name": "Medical Biotechnology", "credit_load": 3},
+                            {"course_code": "BTG408", "course_name": "Plant Biotechnology", "credit_load": 3},
+                            {"course_code": "BTG412", "course_name": "Industrial Biotechnology II", "credit_load": 3}
+                            
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+
+    
+
+] 
+
+
+
